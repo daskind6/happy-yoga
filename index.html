@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Happy Yoga — welcoming Hatha and Vinyasa yoga classes.">
+  <title>Happy Yoga | Find Your Balance</title>
+  <style>
+    :root {
+      --green: #355b4b;
+      --sage: #e8eee8;
+      --cream: #faf8f2;
+      --gold: #c28d50;
+      --ink: #26352e;
+      --muted: #64736a;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--ink);
+      background: var(--cream);
+      line-height: 1.6;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1080px, 90%); margin: 0 auto; }
+    header {
+      background: var(--cream);
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      border-bottom: 1px solid #e6e5dc;
+    }
+    nav {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand { font-size: 1.35rem; font-weight: 700; color: var(--green); text-decoration: none; }
+    .navlinks { display: flex; gap: 24px; flex-wrap: wrap; }
+    .navlinks a { text-decoration: none; font-size: .95rem; }
+    .hero {
+      background: linear-gradient(115deg, rgba(35,67,53,.88), rgba(53,91,75,.72)),
+        radial-gradient(circle at 80% 20%, #c9d6c6, #718b78);
+      color: var(--white);
+      padding: 92px 0 100px;
+    }
+    .hero-inner { max-width: 700px; }
+    .eyebrow { color: #e9d1ae; text-transform: uppercase; letter-spacing: .14em; font-size: .8rem; font-weight: 700; }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.7rem); line-height: 1.08; margin: 14px 0 20px; }
+    .hero p { font-size: 1.15rem; max-width: 580px; color: #f0f3ef; }
+    .button {
+      display: inline-block; margin-top: 18px; padding: 12px 22px;
+      border-radius: 999px; background: #e9d1ae; color: #283c31;
+      text-decoration: none; font-weight: 700;
+    }
+    section { padding: 68px 0; }
+    h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); color: var(--green); margin: 0 0 12px; }
+    .intro { color: var(--muted); max-width: 650px; margin: 0 0 30px; }
+    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .card {
+      background: var(--white); border: 1px solid #e8e8df; border-radius: 18px;
+      padding: 26px; box-shadow: 0 8px 24px rgba(34,54,43,.04);
+    }
+    .card h3 { color: var(--green); margin: 0 0 8px; font-size: 1.25rem; }
+    .tag { color: var(--gold); font-weight: 700; font-size: .9rem; }
+    .details { background: var(--sage); }
+    .detail-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .detail { background: rgba(255,255,255,.72); border-radius: 14px; padding: 22px; }
+    .detail strong { display: block; color: var(--green); font-size: 1.05rem; margin-bottom: 5px; }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: start; }
+    .contact-box { background: white; border-radius: 18px; padding: 26px; border: 1px solid #e8e8df; }
+    .contact-box p { margin: 8px 0; }
+    .note { color: var(--muted); font-size: .9rem; }
+    footer { background: #263f33; color: #eef2ed; padding: 24px 0; text-align: center; font-size: .9rem; }
+    @media (max-width: 700px) {
+      nav { align-items: flex-start; flex-direction: column; padding: 16px 0; }
+      .navlinks { gap: 15px; }
+      .hero { padding: 70px 0 78px; }
+      .cards, .detail-grid, .contact-grid { grid-template-columns: 1fr; }
+      section { padding: 52px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <a class="brand" href="#home">☀ Happy Yoga</a>
+      <div class="navlinks">
+        <a href="#about">About</a>
+        <a href="#classes">Classes</a>
+        <a href="#schedule">Schedule & Fees</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-inner">
+        <div class="eyebrow">Breathe • Move • Feel good</div>
+        <h1>Find your balance at Happy Yoga.</h1>
+        <p>Make a little space for yourself. Join a welcoming yoga class, move at your own pace and take a calmer feeling into the rest of your day.</p>
+        <a class="button" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <h2>A little time for you</h2>
+        <p class="intro">Happy Yoga offers friendly, accessible classes for people who want to build movement, balance and relaxation into their week. Whether you are new to yoga or returning to your practice, you are welcome.</p>
+      </div>
+    </section>
+
+    <section id="classes">
+      <div class="wrap">
+        <h2>Our classes</h2>
+        <p class="intro">Choose the style that feels right for you. Each class lasts 60 minutes.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="tag">STEADY • MINDFUL</div>
+            <h3>Hatha Yoga</h3>
+            <p>A balanced practice focusing on yoga postures, breathing and mindful movement.</p>
+          </article>
+          <article class="card">
+            <div class="tag">FLOWING • ENERGETIC</div>
+            <h3>Vinyasa Yoga</h3>
+            <p>A flowing style that links movement with breath and helps you build strength and flexibility.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="details" id="schedule">
+      <div class="wrap">
+        <h2>Schedule & fees</h2>
+        <p class="intro">Simple details to help you plan your visit.</p>
+        <div class="detail-grid">
+          <div class="detail"><strong>Morning class</strong>8:00 AM</div>
+          <div class="detail"><strong>Evening class</strong>6:00 PM</div>
+          <div class="detail"><strong>Class fee</strong>€12 per class</div>
+        </div>
+        <p class="note" style="margin-top:18px;">Class duration: 60 minutes. Please bring your own yoga mat.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>We'd love to hear from you</h2>
+        <p class="intro">Have a question or want to ask about joining a class? Get in touch.</p>
+        <div class="contact-grid">
+          <div>
+            <h3>Contact Happy Yoga</h3>
+            <p>Replace the sample details below with your real business contact information.</p>
+          </div>
+          <div class="contact-box">
+            <p><strong>Email:</strong> <a href="mailto:hello@example.com">hello@example.com</a></p>
+            <p><strong>Phone:</strong> +49 000 0000000</p>
+            <p><strong>Location:</strong> Add your studio address here</p>
+            <p class="note">These are placeholders, not real contact details.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Happy Yoga · Breathe • Move • Feel good</div>
+  </footer>
+</body>
+</html>
